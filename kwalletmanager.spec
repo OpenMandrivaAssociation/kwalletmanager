@@ -5,10 +5,10 @@
 Summary:	KDE Wallet Management Tool
 Name:		kwalletmanager
 Version:	26.08.3
-Release:	%{?git:0.%{git}.}1
+Release:	%{?git:0.%{git}.}2
 License:	GPLv2 LGPLv2
 Group:		Graphical desktop/KDE
-Url:		https://www.kde.org/applications/system/kwalletmanager/
+Url:		https://apps.kde.org/kwalletmanager5/
 %if 0%{?git:1}
 Source0:	https://invent.kde.org/utilities/kwalletmanager/-/archive/%{gitbranch}/kwalletmanager-%{gitbranchd}.tar.bz2#/kwalletmanager-%{git}.tar.bz2
 %else
